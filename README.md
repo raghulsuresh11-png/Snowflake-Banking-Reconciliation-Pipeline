@@ -1,4 +1,4 @@
-# Snowflake Banking Transaction Reconciliation Pipeline
+# Snowflake - Banking Transaction Reconciliation Pipeline 
 
 An end-to-end, event-driven data engineering project that automates the ingestion, transformation and reconciliation of synthetic banking transactions using **Snowflake, Snowpark Python and Medallion Architecture**.
 The pipeline compares customer transactions against payment settlements and accounting ledger entries to identify financial discrepancies, support audit reporting and improve data quality.
