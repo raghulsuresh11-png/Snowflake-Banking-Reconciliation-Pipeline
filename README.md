@@ -2,7 +2,7 @@
 
 An end-to-end, event-driven data engineering project that automates the ingestion, transformation and reconciliation of synthetic banking transactions using **Snowflake, Snowpark Python and Medallion Architecture**.
 The pipeline compares customer transactions against payment settlements and accounting ledger entries to identify financial discrepancies, support audit reporting and improve data quality.
-> All banking records used in this project are synthetic. No real customer, employer or confidential financial data is used.
+All banking records used in this project are synthetic. No real customer, employer or confidential financial data is used.
 
 ## Business Problem
 Financial institutions receive transaction, settlement and accounting data from multiple independent systems. These records may arrive at different times, contain duplicates or have inconsistent amounts and currencies.
