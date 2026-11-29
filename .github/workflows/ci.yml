@@ -1,0 +1,24 @@
+name: Snowflake Pipeline CI
+on:
+  push:
+    branches:
+      - main
+      - new-branch
+
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate-code:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Validate Python syntax
+        run: python3 -m compileall -q .
