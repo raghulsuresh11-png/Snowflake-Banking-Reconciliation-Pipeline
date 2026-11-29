@@ -20,7 +20,6 @@ when(col("AMOUNT") >= 300, lit ("HIGH")).otherwise(lit("MEDIUM"))
 
 #-----------------------------------------------------------------------------
 #GROUP BY
-
 from snowflake.snowpark.context import get_active_session
 from snowflake.snowpark.functions import col, when, lit,sum,count
 session=get_active_session()
@@ -32,7 +31,6 @@ sum(col("AMOUNT")).alias("TOTAL_SETTLED_AMOUNT"),
 count(col("SETTLEMENT_ID")).alias("SETTLEMENT COUNT")
 )
 #result.show()
-*/
 #--------------------------------------------------------------------------------------
 
 #JOINS
@@ -122,9 +120,9 @@ final_data = reconciliation.with_column(
           lit("AMOUNT MISMATCH"))
     .otherwise(lit("MATCHED"))
 )
-Display final results
-final_data.show()
-Save results into Gold table
+#Display final results
+#final_data.show()
+#Save results into Gold table
 final_data.write.mode("overwrite").save_as_table(
    "BANKING_DB.GOLD.TRANSACTION_RECONCILIATION"
 )
