@@ -174,6 +174,14 @@ During an end-to-end synthetic-data test, a newly uploaded transaction automatic
 
 These results represent a small synthetic-data test and are not production-scale performance benchmarks.
 
+## Version Control and Development Workflow
+The project follows a structured Git-based development workflow:
+- Main branch maintains stable project code.
+- Development branch is used for enhancements and testing.
+- Changes are tracked through Git commits.
+- Pull requests are used to review and integrate changes.
+- Automated code validation is planned using GitHub Actions.
+
 ## Key Data Engineering Concepts Demonstrated
 - Medallion Architecture
 - ETL and ELT pipelines
