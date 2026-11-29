@@ -32,7 +32,6 @@ sum(col("AMOUNT")).alias("TOTAL_SETTLED_AMOUNT"),
 count(col("SETTLEMENT_ID")).alias("SETTLEMENT COUNT")
 )
 #result.show()
-*/
 #--------------------------------------------------------------------------------------
 
 #JOINS
@@ -122,9 +121,9 @@ final_data = reconciliation.with_column(
           lit("AMOUNT MISMATCH"))
     .otherwise(lit("MATCHED"))
 )
-Display final results
-final_data.show()
-Save results into Gold table
+#Display final results
+#final_data.show()
+#Save results into Gold table
 final_data.write.mode("overwrite").save_as_table(
    "BANKING_DB.GOLD.TRANSACTION_RECONCILIATION"
 )
